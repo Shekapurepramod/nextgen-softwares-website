@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <!-- PLACEHOLDER PORTFOLIO ASSET: Replace with actual Interactive Animation project screenshot -->
+  <defs>
+    <linearGradient id="bgAnim" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="animGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="50%" stop-color="#0077FF"/>
+      <stop offset="100%" stop-color="#22E58A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgAnim)"/>
+  <circle cx="400" cy="250" r="190" stroke="url(#animGrad)" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <circle cx="400" cy="250" r="130" stroke="#00D4FF" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="400" cy="250" r="76" fill="url(#animGrad)" fill-opacity="0.16" stroke="url(#animGrad)" stroke-width="2.5"/>
+  <polygon points="384,222 434,250 384,278" fill="#FFFFFF"/>
+  <!-- Floating UI Motion Timeline Cards -->
+  <rect x="64" y="64" width="236" height="92" rx="16" fill="#0B1324" fill-opacity="0.92" stroke="#00D4FF" stroke-opacity="0.35"/>
+  <text x="84" y="96" fill="#38BDF8" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">SCROLL CHOREOGRAPHY</text>
+  <text x="84" y="122" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">60fps GPU Timeline</text>
+  <text x="84" y="142" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11">cubic-bezier(0.16, 1, 0.3, 1)</text>
+
+  <rect x="500" y="344" width="236" height="92" rx="16" fill="#0B1324" fill-opacity="0.92" stroke="#22E58A" stroke-opacity="0.35"/>
+  <text x="520" y="376" fill="#22E58A" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">REDUCED MOTION SAFE</text>
+  <text x="520" y="402" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">Aether 3D Showcase</text>
+  <text x="520" y="422" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11">WebGL + GSAP + Micro-FX</text>
+
+  <rect x="518" y="72" width="218" height="68" rx="14" fill="#0B1324" fill-opacity="0.92" stroke="#8B5CF6" stroke-opacity="0.4"/>
+  <text x="538" y="102" fill="#A78BFA" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">ENGAGEMENT LIFT</text>
+  <text x="538" y="126" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800">+2.9x Time on Page</text>
+</svg>

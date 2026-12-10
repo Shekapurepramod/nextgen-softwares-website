@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <!-- PLACEHOLDER PORTFOLIO ASSET: Replace with actual Mobile App project screenshot -->
+  <defs>
+    <linearGradient id="bgMob" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="100%" stop-color="#0D1933"/>
+    </linearGradient>
+    <linearGradient id="mobGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#22E58A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgMob)"/>
+  <circle cx="400" cy="250" r="220" fill="#8B5CF6" fill-opacity="0.12"/>
+  <circle cx="260" cy="180" r="140" fill="#00D4FF" fill-opacity="0.1"/>
+  <!-- Left Phone -->
+  <rect x="160" y="54" width="220" height="404" rx="34" fill="#091020" stroke="url(#mobGrad)" stroke-width="2.5"/>
+  <rect x="234" y="68" width="72" height="14" rx="7" fill="#1E293B"/>
+  <text x="184" y="114" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11">WALLET BALANCE</text>
+  <text x="184" y="144" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800">$48,920.50</text>
+  <rect x="184" y="164" width="172" height="92" rx="16" fill="url(#mobGrad)"/>
+  <text x="200" y="192" fill="#020617" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">NextPay Virtual</text>
+  <text x="200" y="236" fill="#020617" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">•••• 8842</text>
+  <rect x="184" y="274" width="172" height="52" rx="12" fill="#111C33"/>
+  <circle cx="208" cy="300" r="12" fill="#22E58A" fill-opacity="0.22"/>
+  <text x="230" y="297" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">Cloud Payout</text>
+  <text x="230" y="313" fill="#22E58A" font-family="Inter, Arial, sans-serif" font-size="11">+$2,450.00</text>
+  <rect x="184" y="338" width="172" height="52" rx="12" fill="#111C33"/>
+  <circle cx="208" cy="364" r="12" fill="#00D4FF" fill-opacity="0.22"/>
+  <text x="230" y="361" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">API Transfer</text>
+  <text x="230" y="377" fill="#38BDF8" font-family="Inter, Arial, sans-serif" font-size="11">Instant • Verified</text>
+
+  <!-- Right Phone -->
+  <rect x="420" y="42" width="220" height="404" rx="34" fill="#0B1324" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <rect x="494" y="56" width="72" height="14" rx="7" fill="#1E293B"/>
+  <text x="444" y="102" fill="#38BDF8" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">FLUTTER NATIVE 60FPS</text>
+  <text x="444" y="128" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">Smart Analytics</text>
+  <rect x="444" y="148" width="172" height="128" rx="16" fill="#111C33"/>
+  <path d="M462 246 C490 240, 502 204, 526 212 C550 220, 572 174, 598 168" stroke="#22E58A" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="598" cy="168" r="5" fill="#00D4FF"/>
+  <rect x="444" y="294" width="80" height="66" rx="12" fill="#111C33"/>
+  <text x="456" y="324" fill="#00D4FF" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800">4.9★</text>
+  <text x="456" y="344" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="10">App Store</text>
+  <rect x="536" y="294" width="80" height="66" rx="12" fill="#111C33"/>
+  <text x="548" y="324" fill="#22E58A" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800">120K</text>
+  <text x="548" y="344" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="10">Active Users</text>
+  <rect x="444" y="376" width="172" height="40" rx="12" fill="url(#mobGrad)"/>
+  <text x="485" y="400" fill="#020617" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">Biometric Sync</text>
+</svg>

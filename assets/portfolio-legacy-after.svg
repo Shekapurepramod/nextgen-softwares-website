@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <!-- PLACEHOLDER PORTFOLIO ASSET: Replace with actual "After" screenshot of modernized website -->
+  <defs>
+    <linearGradient id="bgAfter" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="100%" stop-color="#09152B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="50%" stop-color="#0077FF"/>
+      <stop offset="100%" stop-color="#22E58A"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.25" cy="0.3" r="0.5">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="0.82" cy="0.72" r="0.45">
+      <stop offset="0%" stop-color="#22E58A" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22E58A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgAfter)"/>
+  <rect width="800" height="500" fill="url(#glowCyan)"/>
+  <rect width="800" height="500" fill="url(#glowGreen)"/>
+  <!-- Subtle Grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1">
+    <line x1="100" y1="0" x2="100" y2="500"/><line x1="200" y1="0" x2="200" y2="500"/>
+    <line x1="300" y1="0" x2="300" y2="500"/><line x1="400" y1="0" x2="400" y2="500"/>
+    <line x1="500" y1="0" x2="500" y2="500"/><line x1="600" y1="0" x2="600" y2="500"/>
+    <line x1="700" y1="0" x2="700" y2="500"/>
+    <line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="400" x2="800" y2="400"/>
+  </g>
+  <!-- Modern Glass Navbar -->
+  <rect x="28" y="20" width="744" height="48" rx="14" fill="#0F172A" fill-opacity="0.82" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <circle cx="56" cy="44" r="11" fill="url(#accentGrad)"/>
+  <text x="76" y="49" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">ApexFlow Cloud</text>
+  <rect x="250" y="38" width="46" height="10" rx="5" fill="#94A3B8" fill-opacity="0.45"/>
+  <rect x="314" y="38" width="54" height="10" rx="5" fill="#94A3B8" fill-opacity="0.45"/>
+  <rect x="386" y="38" width="48" height="10" rx="5" fill="#94A3B8" fill-opacity="0.45"/>
+  <rect x="650" y="30" width="104" height="28" rx="8" fill="url(#accentGrad)"/>
+  <text x="671" y="48" fill="#020617" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">Live Portal</text>
+
+  <!-- Modern Hero Block -->
+  <rect x="44" y="102" width="158" height="24" rx="12" fill="#00D4FF" fill-opacity="0.12" stroke="#00D4FF" stroke-opacity="0.45"/>
+  <text x="60" y="118" fill="#38BDF8" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">Lighthouse Score: 99/100</text>
+  <text x="44" y="168" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800">Autonomous Global</text>
+  <text x="44" y="206" fill="url(#accentGrad)" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800">Logistics OS</text>
+  <text x="44" y="236" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="13">Rebuilt from legacy PHP to Next.js, Node &amp; Real-time Telemetry.</text>
+  <rect x="44" y="260" width="136" height="38" rx="10" fill="url(#accentGrad)"/>
+  <text x="68" y="283" fill="#020617" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">Track Shipment</text>
+  <rect x="192" y="260" width="124" height="38" rx="10" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/>
+  <text x="218" y="283" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600">API Docs</text>
+
+  <!-- Right Glass Telemetry Card -->
+  <rect x="430" y="96" width="326" height="224" rx="18" fill="#0B1324" fill-opacity="0.88" stroke="#00D4FF" stroke-opacity="0.3"/>
+  <text x="454" y="126" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">THROUGHPUT &amp; CONVERSION</text>
+  <text x="454" y="160" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800">0.4s LCP</text>
+  <rect x="614" y="138" width="118" height="24" rx="12" fill="#22E58A" fill-opacity="0.14"/>
+  <text x="628" y="154" fill="#22E58A" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">+184% Leads</text>
+  <!-- Smooth Chart Curve -->
+  <path d="M454 275 C495 270, 520 225, 558 232 C595 239, 622 185, 662 192 C694 198, 712 162, 734 156" stroke="url(#accentGrad)" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <circle cx="734" cy="156" r="5" fill="#22E58A"/>
+  <line x1="454" y1="292" x2="734" y2="292" stroke="#1E293B"/>
+
+  <!-- Bottom 3 Glass Bento Feature Cards -->
+  <rect x="44" y="346" width="224" height="118" rx="16" fill="#0B1324" fill-opacity="0.85" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <circle cx="72" cy="376" r="14" fill="#00D4FF" fill-opacity="0.16"/>
+  <text x="64" y="416" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">16x Faster Load</text>
+  <text x="64" y="438" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11">6.4s down to 0.4s edge cache</text>
+
+  <rect x="288" y="346" width="224" height="118" rx="16" fill="#0B1324" fill-opacity="0.85" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <circle cx="316" cy="376" r="14" fill="#22E58A" fill-opacity="0.16"/>
+  <text x="308" y="416" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">100% Mobile Ready</text>
+  <text x="308" y="438" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11">Adaptive fluid responsive UI</text>
+
+  <rect x="532" y="346" width="224" height="118" rx="16" fill="#0B1324" fill-opacity="0.85" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <circle cx="560" cy="376" r="14" fill="#8B5CF6" fill-opacity="0.22"/>
+  <text x="552" y="416" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Zero-Downtime API</text>
+  <text x="552" y="438" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11">Automated CI/CD &amp; SSL edge</text>
+</svg>

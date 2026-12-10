@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextGen Softwares — We Build, Upgrade &amp; Grow Your Digital Business</title>
+  <meta name="description" content="NextGen Softwares engineers high-performance commercial websites, modernizes legacy software and mobile apps, crafts 60fps web animations, scales businesses via social media ads, and mentors aspiring IT talent." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+          colors: {
+            brand: {
+              50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc',
+              400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca',
+              800: '#3730a3', 900: '#312e81'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/tejas-ui.css" />
+</head>
+<body class="bg-white text-slate-700 antialiased">
+
+  <!-- Fixed Header -->
+  <header id="site-header" class="site-header">
+    <div class="container-main flex items-center justify-between h-20">
+      <a href="#home" class="nav-brand">
+        <img src="assets/logo.png" alt="NextGen Softwares" class="w-9 h-9 rounded-full object-cover border border-slate-200" />
+        <span>NextGen <span class="accent">Softwares</span></span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#technology" class="nav-link">Technology</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="admin.html" class="text-xs font-semibold text-slate-500 hover:text-brand-600 px-3 py-2 rounded-full border border-slate-200 hover:border-brand-200 transition">Admin</a>
+        <a href="#contact" class="btn-solid">Contact Now</a>
+      </div>
+
+      <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100" aria-label="Open menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-menu-overlay" class="fixed inset-0 bg-slate-900/40 z-50 hidden"></div>
+  <aside id="mobile-menu" class="fixed top-0 right-0 bottom-0 w-72 bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 p-6 flex flex-col">
+    <div class="flex items-center justify-between mb-8">
+      <span class="font-extrabold text-lg text-slate-900">NextGen <span class="text-brand-600">Softwares</span></span>
+      <button id="mobile-menu-close" class="p-2 rounded-lg text-slate-500 hover:bg-slate-100" aria-label="Close menu">✕</button>
+    </div>
+    <nav class="flex flex-col gap-4 text-base font-medium text-slate-700">
+      <a href="#home" class="hover:text-brand-600">Home</a>
+      <a href="#about" class="hover:text-brand-600">About</a>
+      <a href="#services" class="hover:text-brand-600">Services</a>
+      <a href="#technology" class="hover:text-brand-600">Technology</a>
+      <a href="#projects" class="hover:text-brand-600">Projects</a>
+      <a href="#contact" class="hover:text-brand-600">Contact</a>
+      <a href="admin.html" class="hover:text-brand-600">Admin Dashboard</a>
+    </nav>
+    <a href="#contact" class="btn-solid mt-auto w-full text-center">Contact Now</a>
+  </aside>
+
+  <!-- Section 1: Hero -->
+  <section id="home" class="relative bg-white pt-28 pb-16 lg:min-h-screen lg:flex lg:items-center overflow-hidden">
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-200/40 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-1/2 -left-24 w-80 h-80 bg-brand-100 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="container-main relative z-10 grid lg:grid-cols-[1.6fr_1fr] gap-12 items-center">
+      <div>
+        <div class="trust-badge mb-6">
+          <span class="pulse-dot"></span>
+          <span>Available for new Projects</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl xl:text-[2.65rem] font-bold leading-[1.2] tracking-tight text-slate-900 mb-5">
+          We Build <span class="text-brand-600">Websites, Apps &amp; Custom Software</span><br class="hidden sm:inline" />
+          to Upgrade &amp; Grow Your <span class="text-brand-600">Business</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mb-6">
+          NextGen Softwares engineers high-performance commercial websites, modernizes legacy software and mobile apps, crafts 60fps web animations, scales businesses via social media ads, and mentors aspiring IT talent.
+        </p>
+
+        <div class="flex flex-wrap gap-3 mb-6 text-sm font-medium text-slate-700">
+          <span class="inline-flex items-center gap-2 bg-slate-50 border border-slate-200 px-3.5 py-1.5 rounded-full">
+            <span class="text-brand-600 font-bold">✓</span> Commercial Websites &amp; Mobile Apps
+          </span>
+          <span class="inline-flex items-center gap-2 bg-slate-50 border border-slate-200 px-3.5 py-1.5 rounded-full">
+            <span class="text-brand-600 font-bold">✓</span> Legacy Modernization &amp; Growth Ads
+          </span>
+        </div>
+
+        <div class="flex flex-wrap gap-2.5 mb-8">
+          <span class="tech-badge">React</span>
+          <span class="tech-badge">Node.js</span>
+          <span class="tech-badge">SQL</span>
+          <span class="tech-badge">React Native</span>
+        </div>
+
+        <div class="flex flex-wrap gap-4">
+          <a href="#contact" class="btn-solid">Get a Free Consultation →</a>
+          <a href="#services" class="btn-outline">Our Services</a>
+        </div>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <div class="w-64 h-64 sm:w-72 sm:h-72 rounded-full p-2 bg-white border-4 border-white shadow-2xl ring-1 ring-slate-100 overflow-hidden mb-6">
+          <img src="assets/logo.png" alt="NextGen Softwares" class="w-full h-full object-cover rounded-full" />
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="#contact" aria-label="Email" class="w-10 h-10 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:border-brand-600 hover:text-brand-600 transition">✉</a>
+          <a href="#projects" aria-label="Portfolio" class="w-10 h-10 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:border-brand-600 hover:text-brand-600 transition">💼</a>
+          <a href="#services" aria-label="Services" class="w-10 h-10 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:border-brand-600 hover:text-brand-600 transition">⚡</a>
+          <a href="#technology" aria-label="Technology" class="w-10 h-10 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:border-brand-600 hover:text-brand-600 transition">💻</a>
+          <a href="admin.html" aria-label="Admin" class="w-10 h-10 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:border-brand-600 hover:text-brand-600 transition">🔒</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Trusted Globally & Metrics -->
+  <section id="trust" class="bg-slate-50 border-y border-slate-100 py-20">
+    <div class="container-main text-center" data-reveal>
+      <div class="trust-badge mb-4">
+        <span class="pulse-dot"></span>
+        <span>Trusted by Businesses Worldwide</span>
+      </div>
+      <h2 class="section-title mb-3">Currently working with clients across <span class="text-brand-600">6 countries</span></h2>
+      <p class="text-slate-600 max-w-2xl mx-auto mb-12">Delivering reliable, scalable digital products, legacy upgrades, and ROI-focused growth systems.</p>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 mb-14">
+        <div class="stat-card">
+          <div class="w-12 h-12 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center mx-auto mb-3 text-xl">🌍</div>
+          <div class="text-3xl font-extrabold text-brand-600">6+</div>
+          <div class="text-sm text-slate-500 font-medium mt-1">Countries Worked With</div>
+        </div>
+        <div class="stat-card">
+          <div class="w-12 h-12 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center mx-auto mb-3 text-xl">🚀</div>
+          <div class="text-3xl font-extrabold text-brand-600">25+</div>
+          <div class="text-sm text-slate-500 font-medium mt-1">Projects Delivered</div>
+        </div>
+        <div class="stat-card">
+          <div class="w-12 h-12 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center mx-auto mb-3 text-xl">⚡</div>
+          <div class="text-3xl font-extrabold text-brand-600">99.9%</div>
+          <div class="text-sm text-slate-500 font-medium mt-1">Uptime &amp; Performance</div>
+        </div>
+        <div class="stat-card">
+          <div class="w-12 h-12 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center mx-auto mb-3 text-xl">🏢</div>
+          <div class="text-3xl font-extrabold text-brand-600">10+</div>
+          <div class="text-sm text-slate-500 font-medium mt-1">Industries Served</div>
+        </div>
+      </div>
+
+      <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-6">Working with businesses in</p>
+      <div class="flex flex-wrap justify-center gap-6 sm:gap-10">
+        <div class="flag-badge"><div class="flag-circle">🇮🇳</div><span class="text-xs font-semibold text-slate-600">India</span></div>
+        <div class="flag-badge"><div class="flag-circle">🇨🇦</div><span class="text-xs font-semibold text-slate-600">Canada</span></div>
+        <div class="flag-badge"><div class="flag-circle">🇺🇸</div><span class="text-xs font-semibold text-slate-600">USA</span></div>
+        <div class="flag-badge"><div class="flag-circle">🇵🇹</div><span class="text-xs font-semibold text-slate-600">Portugal</span></div>
+        <div class="flag-badge"><div class="flag-circle">🇬🇧</div><span class="text-xs font-semibold text-slate-600">UK</span></div>
+        <div class="flag-badge"><div class="flag-circle">🇳🇬</div><span class="text-xs font-semibold text-slate-600">Nigeria</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Why Work With Us -->
+  <section id="why-work" class="bg-white py-20">
+    <div class="container-main" data-reveal>
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="section-eyebrow">WHY WORK WITH US</span>
+        <h2 class="section-title mb-3">More than just code — we build solutions that solve real business problems</h2>
+        <p class="text-slate-600">Every website, app, and campaign is engineered for speed, conversion, and long-term maintainability.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 mb-10">
+        <div class="why-card">
+          <span class="why-number">01</span>
+          <div class="why-icon text-xl">🎯</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">Business-Focused</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">We align engineering with revenue goals—combining high-converting UX, 60fps animations, and targeted Meta &amp; Google Ads.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-number">02</span>
+          <div class="why-icon text-xl">⚙️</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">Modern &amp; Scalable</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">We upgrade legacy software into clean, cloud-ready architectures with React, Node.js, SQL, and mobile-first performance.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-number">03</span>
+          <div class="why-icon text-xl">🤝</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">End-to-End Development</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">From discovery and UI/UX to deployment, security hardening, and ongoing IT mentorship—we handle the full lifecycle.</p>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <a href="#contact" class="btn-solid">Let's Work Together →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Services -->
+  <section id="services" class="bg-slate-50 border-y border-slate-100 py-20">
+    <div class="container-main" data-reveal>
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="section-eyebrow">SERVICES</span>
+        <h2 class="section-title mb-3">What We Can Build for Your Business</h2>
+        <p class="text-slate-600">Comprehensive engineering, modernization, and digital growth services tailored to your stage.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        <article class="service-card">
+          <div class="service-thumb">
+            <img src="assets/portfolio-ecommerce.svg" alt="Commercial Website Development" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Website Development</h3>
+            <p class="text-sm text-slate-600 mb-5 flex-1">High-performance commercial websites, e-commerce storefronts, and 60fps interactive web experiences.</p>
+            <div class="pt-4 border-t border-slate-100 grid grid-cols-2 gap-2">
+              <button type="button" class="px-3 py-2 rounded-full text-xs font-semibold bg-brand-50 text-brand-700 hover:bg-brand-100 transition"
+                data-modal-title="Commercial Website Development"
+                data-modal-category="Web Engineering"
+                data-modal-body="We build SEO-optimized, lightning-fast commercial websites and e-commerce platforms with custom 60fps animations, responsive layouts, and conversion-focused architecture."
+                data-service-select="Website Development">Learn More</button>
+              <a href="#contact" data-select-service="Website Development" class="px-3 py-2 rounded-full text-xs font-semibold bg-brand-600 text-white text-center hover:bg-brand-700 transition">Contact Now</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-thumb">
+            <img src="assets/portfolio-mobile.svg" alt="Mobile App Development" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <h3 class="text-lg font-bold text-slate-900 mb-2">App Development</h3>
+            <p class="text-sm text-slate-600 mb-5 flex-1">Cross-platform iOS &amp; Android mobile apps built with React Native for smooth native performance.</p>
+            <div class="pt-4 border-t border-slate-100 grid grid-cols-2 gap-2">
+              <button type="button" class="px-3 py-2 rounded-full text-xs font-semibold bg-brand-50 text-brand-700 hover:bg-brand-100 transition"
+                data-modal-title="Mobile App Development"
+                data-modal-category="iOS & Android"
+                data-modal-body="End-to-end mobile app development from wireframes to App Store & Play Store launch, featuring offline sync, push notifications, and secure APIs."
+                data-service-select="App Development">Learn More</button>
+              <a href="#contact" data-select-service="App Development" class="px-3 py-2 rounded-full text-xs font-semibold bg-brand-600 text-white text-center hover:bg-brand-700 transition">Contact Now</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-thumb">
+            <img src="assets/portfolio-legacy-after.svg" alt="Legacy Software Modernization" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Custom Software &amp; Upgrades</h3>
+            <p class="text-sm text-slate-600 mb-5 flex-1">Modernize legacy systems into secure, scalable cloud applications and custom business dashboards.</p>
+            <div class="pt-4 border-t border-slate-100 grid grid-cols-2 gap-2">
+              <button type="button" class="px-3 py-2 rounded-full text-xs font-semibold bg-brand-50 text-brand-700 hover:bg-brand-100 transition"
+                data-modal-title="Custom Software & Legacy Modernization"
+                data-modal-category="Software Architecture"
+                data-modal-body="We refactor outdated monoliths and desktop tools into modern web platforms with clean databases, role-based access control, and automated testing."
+                data-service-select="Custom Software & Upgrades">Learn More</button>
+              <a href="#contact" data-select-service="Custom Software & Upgrades" class="px-3 py-2 rounded-full text-xs font-semibold bg-brand-600 text-white text-center hover:bg-brand-700 transition">Contact Now</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-thumb">
+            <img src="assets/portfolio-ai.svg" alt="AI Automations & Growth Ads" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <h3 class="text-lg font-bold text-slate-900 mb-2">AI Automations &amp; Growth Ads</h3>
+            <p class="text-sm text-slate-600 mb-5 flex-1">AI-powered workflows, Meta &amp; Google Ads ROI scaling, and IT career mentorship programs.</p>
+            <div class="pt-4 border-t border-slate-100 grid grid-cols-2 gap-2">
+              <button type="button" class="px-3 py-2 rounded-full text-xs font-semibold bg-brand-50 text-brand-700 hover:bg-brand-100 transition"
+                data-modal-title="AI Automations & Digital Growth"
+                data-modal-category="AI & Marketing"
+                data-modal-body="Automate repetitive business operations with AI agents and scale customer acquisition through data-driven Meta & Google Ads campaigns."
+                data-service-select="AI Automations & Growth Ads">Learn More</button>
+              <a href="#contact" data-select-service="AI Automations & Growth Ads" class="px-3 py-2 rounded-full text-xs font-semibold bg-brand-600 text-white text-center hover:bg-brand-700 transition">Contact Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="text-center">
+        <a href="#contact" class="btn-solid">Get a Free Consultation →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Projects / Portfolio -->
+  <section id="projects" class="bg-white py-20">
+    <div class="container-main" data-reveal>
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="section-eyebrow">PORTFOLIO</span>
+        <h2 class="section-title mb-3">Selected Case Studies</h2>
+        <p class="text-slate-600">Real-world engineering, 60fps web motion, legacy transformations, and growth results.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="service-card">
+          <div class="service-thumb"><img src="assets/portfolio-animation.svg" alt="60fps Motion System" /></div>
+          <div class="p-5">
+            <span class="text-xs font-bold text-brand-600 uppercase">Web Motion</span>
+            <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">60fps Interactive Product Showcase</h3>
+            <p class="text-sm text-slate-600 mb-4">GPU-accelerated scroll storytelling that boosted visitor engagement by 3.2x.</p>
+            <button type="button" class="text-sm font-semibold text-brand-600 hover:text-brand-700"
+              data-modal-title="60fps Interactive Product Showcase"
+              data-modal-category="Web Motion & UX"
+              data-modal-body="Engineered a zero-jank 60fps animation pipeline using IntersectionObserver and CSS transforms, reducing bounce rate by 41%."
+              data-service-select="Website Development">View Case Study →</button>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-thumb"><img src="assets/portfolio-growth.svg" alt="Growth Ads ROI" /></div>
+          <div class="p-5">
+            <span class="text-xs font-bold text-brand-600 uppercase">Growth &amp; Ads</span>
+            <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Meta &amp; Google Ads ROI Engine</h3>
+            <p class="text-sm text-slate-600 mb-4">Full-funnel ad tracking and landing page optimization delivering 4.8x ROAS.</p>
+            <button type="button" class="text-sm font-semibold text-brand-600 hover:text-brand-700"
+              data-modal-title="Meta & Google Ads ROI Engine"
+              data-modal-category="Performance Marketing"
+              data-modal-body="Paired high-speed landing pages with conversion API tracking and A/B tested creatives to achieve 4.8x return on ad spend."
+              data-service-select="AI Automations & Growth Ads">View Case Study →</button>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-thumb"><img src="assets/portfolio-legacy-before.svg" alt="Legacy Upgrade" /></div>
+          <div class="p-5">
+            <span class="text-xs font-bold text-brand-600 uppercase">Modernization</span>
+            <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Legacy ERP Cloud Migration</h3>
+            <p class="text-sm text-slate-600 mb-4">Migrated a 12-year-old desktop system to a secure, real-time web platform.</p>
+            <button type="button" class="text-sm font-semibold text-brand-600 hover:text-brand-700"
+              data-modal-title="Legacy ERP Cloud Migration"
+              data-modal-category="Legacy Modernization"
+              data-modal-body="Rebuilt core workflows with React, Node.js, and PostgreSQL, cutting report generation time from 45 seconds to under 300ms."
+              data-service-select="Custom Software & Upgrades">View Case Study →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Technology, Process & IT Career Mentorship -->
+  <section id="technology" class="bg-slate-50 border-y border-slate-100 py-20">
+    <div class="container-main" data-reveal>
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="section-eyebrow">PROCESS &amp; MENTORSHIP</span>
+        <h2 class="section-title mb-3">How We Deliver &amp; Empower IT Talent</h2>
+        <p class="text-slate-600">Structured 4-step engineering delivery alongside hands-on IT career roadmaps.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12">
+        <div class="stat-card text-left">
+          <span class="text-xs font-bold text-brand-600">STEP 01</span>
+          <h3 class="text-base font-bold text-slate-900 mt-1 mb-1">Discovery &amp; Strategy</h3>
+          <p class="text-sm text-slate-600">Audit goals, users, and technical requirements.</p>
+        </div>
+        <div class="stat-card text-left">
+          <span class="text-xs font-bold text-brand-600">STEP 02</span>
+          <h3 class="text-base font-bold text-slate-900 mt-1 mb-1">UI/UX &amp; Architecture</h3>
+          <p class="text-sm text-slate-600">Design clean interfaces and secure data models.</p>
+        </div>
+        <div class="stat-card text-left">
+          <span class="text-xs font-bold text-brand-600">STEP 03</span>
+          <h3 class="text-base font-bold text-slate-900 mt-1 mb-1">Agile Build &amp; QA</h3>
+          <p class="text-sm text-slate-600">Rapid sprints with 60fps polish and security checks.</p>
+        </div>
+        <div class="stat-card text-left">
+          <span class="text-xs font-bold text-brand-600">STEP 04</span>
+          <h3 class="text-base font-bold text-slate-900 mt-1 mb-1">Launch &amp; Scale</h3>
+          <p class="text-sm text-slate-600">Deploy globally, monitor uptime, and grow traffic.</p>
+        </div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <span class="section-eyebrow">IT CAREER MENTORSHIP</span>
+          <h3 class="text-xl font-bold text-slate-900 mb-1">Build • Learn • Innovate</h3>
+          <p class="text-sm text-slate-600 max-w-xl">We mentor aspiring developers across Frontend, Backend, DevOps, and AI/ML with real-world project reviews and career guidance.</p>
+        </div>
+        <a href="#contact" data-select-service="IT Career Mentorship" class="btn-outline whitespace-nowrap">Apply for Mentorship</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: About -->
+  <section id="about" class="bg-white py-20">
+    <div class="container-main grid md:grid-cols-2 gap-10 items-center" data-reveal>
+      <div>
+        <span class="section-eyebrow">ABOUT NEXTGEN SOFTWARES</span>
+        <h2 class="section-title mb-4">Engineering Digital Excellence for Modern Businesses</h2>
+        <p class="text-slate-600 mb-4">
+          NextGen Softwares is a full-stack software engineering and digital growth studio. We partner with startups, SMEs, and enterprises to build commercial websites, mobile apps, and custom software that drive measurable growth.
+        </p>
+        <p class="text-slate-600 mb-6">
+          Our mission is simple: <strong>Build • Learn • Innovate</strong> — delivering rock-solid software for clients while mentoring the next generation of IT engineers.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <span class="tech-badge">Security-First</span>
+          <span class="tech-badge">60fps Performance</span>
+          <span class="tech-badge">Global Delivery</span>
+        </div>
+      </div>
+      <div class="bg-brand-50 border border-brand-100 rounded-2xl p-8">
+        <h3 class="text-lg font-bold text-slate-900 mb-4">Why Clients Stay With Us</h3>
+        <ul class="space-y-3 text-sm text-slate-700">
+          <li class="flex items-start gap-2.5"><span class="text-brand-600 font-bold">✓</span> Transparent pricing and weekly milestone demos</li>
+          <li class="flex items-start gap-2.5"><span class="text-brand-600 font-bold">✓</span> Zero-bloat, clean, maintainable codebases</li>
+          <li class="flex items-start gap-2.5"><span class="text-brand-600 font-bold">✓</span> Strict data privacy &amp; security best practices</li>
+          <li class="flex items-start gap-2.5"><span class="text-brand-600 font-bold">✓</span> Dedicated post-launch support &amp; growth optimization</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 8: Contact & Query Form -->
+  <section id="contact" class="bg-slate-50 border-t border-slate-100 py-20">
+    <div class="container-main max-w-3xl" data-reveal>
+      <div class="text-center mb-10">
+        <span class="section-eyebrow">START A PROJECT</span>
+        <h2 class="section-title mb-3">Send Us Your Query</h2>
+        <p class="text-slate-600">Tell us about your project, timeline, or mentorship goals. We respond within 24 hours.</p>
+      </div>
+
+      <form id="query-form" class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm space-y-5" novalidate>
+        <!-- Honeypot anti-spam -->
+        <input type="text" id="query-website" name="website" class="hidden" tabindex="-1" autocomplete="off" />
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label for="query-name" class="block text-xs font-semibold text-slate-700 mb-1.5">Full Name *</label>
+            <input id="query-name" type="text" required placeholder="John Doe" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+          </div>
+          <div>
+            <label for="query-email" class="block text-xs font-semibold text-slate-700 mb-1.5">Email Address *</label>
+            <input id="query-email" type="email" required placeholder="john@company.com" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-5">
+          <div>
+            <label for="query-phone" class="block text-xs font-semibold text-slate-700 mb-1.5">Phone / WhatsApp</label>
+            <input id="query-phone" type="tel" placeholder="+1 555 234 5678" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+          </div>
+          <div>
+            <label for="query-service" class="block text-xs font-semibold text-slate-700 mb-1.5">Service Needed</label>
+            <select id="query-service" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+              <option value="Website Development">Website Development</option>
+              <option value="App Development">App Development</option>
+              <option value="Custom Software & Upgrades">Custom Software &amp; Upgrades</option>
+              <option value="AI Automations & Growth Ads">AI Automations &amp; Growth Ads</option>
+              <option value="IT Career Mentorship">IT Career Mentorship</option>
+              <option value="General Inquiry">General Inquiry</option>
+            </select>
+          </div>
+          <div>
+            <label for="query-budget" class="block text-xs font-semibold text-slate-700 mb-1.5">Estimated Budget</label>
+            <select id="query-budget" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+              <option value="Not specified">Not specified</option>
+              <option value="Under $1,000">Under $1,000</option>
+              <option value="$1,000 - $5,000">$1,000 - $5,000</option>
+              <option value="$5,000 - $15,000">$5,000 - $15,000</option>
+              <option value="$15,000+">$15,000+</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="query-message" class="block text-xs font-semibold text-slate-700 mb-1.5">Project Details *</label>
+          <textarea id="query-message" rows="4" required placeholder="Tell us about your goals, timeline, and what you want to build..." class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+        </div>
+
+        <button id="query-submit" type="submit" class="btn-solid w-full sm:w-auto">Send Inquiry →</button>
+        <p id="query-status" class="text-sm"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Section 9: Bottom CTA Banner -->
+  <section id="cta" class="bg-white py-16">
+    <div class="container-main">
+      <div class="cta-simple flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-semibold text-emerald-700 mb-2">
+            <span class="pulse-dot"></span> Available for new projects
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-1">Have a project in mind?</h2>
+          <p class="text-sm sm:text-base text-slate-600">Let's discuss how we can build, upgrade, and scale your digital business.</p>
+        </div>
+        <a href="#contact" class="btn-solid whitespace-nowrap">Get a Free Consultation →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dark Footer -->
+  <footer class="site-footer pt-16 pb-8">
+    <div class="container-main">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.3fr] gap-10 pb-12 border-b border-white/10">
+        <div>
+          <div class="text-2xl font-extrabold text-white mb-3">NextGen <span class="text-brand-400">Softwares</span></div>
+          <p class="text-sm leading-relaxed mb-5">We build commercial websites, mobile apps, custom software, 60fps animations, and growth ad systems for businesses worldwide.</p>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-slate-300">
+            <span class="pulse-dot"></span> Available for new projects
+          </span>
+        </div>
+
+        <div>
+          <h3 class="site-footer-title">Services</h3>
+          <ul class="site-footer-list">
+            <li><a href="#services">› Web Development</a></li>
+            <li><a href="#services">› App Development</a></li>
+            <li><a href="#services">› Custom Software</a></li>
+            <li><a href="#services">› AI &amp; Growth Ads</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="site-footer-title">Quick Links</h3>
+          <ul class="site-footer-list">
+            <li><a href="#home">› Home</a></li>
+            <li><a href="#about">› About</a></li>
+            <li><a href="#technology">› Technology</a></li>
+            <li><a href="#projects">› Projects</a></li>
+            <li><a href="#contact">› Contact</a></li>
+            <li><a href="admin.html">› Admin Dashboard</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="site-footer-title">Contact Now</h3>
+          <p class="text-sm mb-4">Ready to start? Reach out directly or send a query above.</p>
+          <div class="flex items-center gap-3 mb-5">
+            <span class="w-9 h-9 rounded-full bg-brand-500/20 text-brand-400 flex items-center justify-center text-sm">✉</span>
+            <a href="mailto:hello@nextgensoftwares.com" class="text-sm text-white hover:text-brand-400 transition">hello@nextgensoftwares.com</a>
+          </div>
+          <a href="#contact" class="btn-solid text-xs px-5 py-2.5">Contact Now →</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© 2026 NextGen Softwares. All rights reserved.</p>
+        <div class="flex items-center gap-4">
+          <a href="#about" class="hover:text-white transition">Privacy Policy</a>
+          <span>|</span>
+          <a href="#contact" class="hover:text-white transition">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div id="detail-modal" class="fixed inset-0 bg-slate-900/50 z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative">
+      <button id="modal-close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200 flex items-center justify-center" aria-label="Close">✕</button>
+      <span id="modal-category" class="section-eyebrow"></span>
+      <h3 id="modal-title" class="text-xl font-bold text-slate-900 mb-3"></h3>
+      <p id="modal-body" class="text-sm text-slate-600 leading-relaxed mb-6"></p>
+      <button id="modal-cta" type="button" class="btn-solid w-full">Request This Service →</button>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Back to top" class="fixed bottom-6 right-6 w-12 h-12 rounded-full bg-brand-600 text-white shadow-xl flex items-center justify-center hover:bg-brand-700 transition opacity-0 pointer-events-none z-40">↑</button>
+
+  <!-- Cookie Toast -->
+  <div id="cookie-toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-xs sm:text-sm px-5 py-3 rounded-full shadow-2xl flex items-center gap-4 z-40 hidden">
+    <span>We use minimal cookies for essential site preferences.</span>
+    <button id="cookie-accept" class="bg-brand-600 hover:bg-brand-500 text-white font-semibold px-3.5 py-1 rounded-full text-xs">Got it</button>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

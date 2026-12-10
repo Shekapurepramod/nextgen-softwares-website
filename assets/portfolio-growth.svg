@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <!-- PLACEHOLDER PORTFOLIO ASSET: Replace with actual Growth & Interactive Animation project screenshot -->
+  <defs>
+    <linearGradient id="bgGrowth" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="100%" stop-color="#0A192F"/>
+    </linearGradient>
+    <linearGradient id="growthGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#22E58A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgGrowth)"/>
+  <circle cx="620" cy="120" r="180" fill="#22E58A" fill-opacity="0.1"/>
+  <circle cx="160" cy="380" r="180" fill="#00D4FF" fill-opacity="0.1"/>
+  <rect x="44" y="42" width="712" height="416" rx="20" fill="#0B1324" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="76" y="88" fill="#38BDF8" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">INTERACTIVE LAUNCH + META &amp; GOOGLE ADS</text>
+  <text x="76" y="122" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800">Lumina Studio Campaign Hub</text>
+
+  <!-- 3 KPI Cards -->
+  <rect x="76" y="150" width="202" height="106" rx="14" fill="#111C33" stroke="#00D4FF" stroke-opacity="0.28"/>
+  <text x="96" y="180" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11">RETURN ON AD SPEND</text>
+  <text x="96" y="220" fill="#22E58A" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800">4.2x</text>
+  <text x="96" y="242" fill="#38BDF8" font-family="Inter, Arial, sans-serif" font-size="11">Meta + YouTube + Search</text>
+
+  <rect x="298" y="150" width="202" height="106" rx="14" fill="#111C33" stroke="#22E58A" stroke-opacity="0.28"/>
+  <text x="318" y="180" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11">QUALIFIED LEADS / MO</text>
+  <text x="318" y="220" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800">1,480</text>
+  <text x="318" y="242" fill="#22E58A" font-family="Inter, Arial, sans-serif" font-size="11">+230% vs Baseline</text>
+
+  <rect x="520" y="150" width="202" height="106" rx="14" fill="#111C33" stroke="#8B5CF6" stroke-opacity="0.28"/>
+  <text x="540" y="180" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11">INTERACTIVE LANDING FPS</text>
+  <text x="540" y="220" fill="#00D4FF" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800">60fps</text>
+  <text x="540" y="242" fill="#A78BFA" font-family="Inter, Arial, sans-serif" font-size="11">3.6x Lower Bounce Rate</text>
+
+  <!-- Growth Graph Area -->
+  <rect x="76" y="276" width="646" height="152" rx="16" fill="#070D1A" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <path d="M104 398 L190 384 L278 360 L366 368 L454 328 L542 316 L630 296 L696 290" stroke="url(#growthGrad)" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="696" cy="290" r="6" fill="#22E58A"/>
+  <text x="104" y="308" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">90-DAY PIPELINE VELOCITY</text>
+</svg>
