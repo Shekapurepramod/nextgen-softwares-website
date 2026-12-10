@@ -8,6 +8,6 @@
 window.NEXTGEN_CONFIG = {
   SUPABASE_URL: '',
   SUPABASE_ANON_KEY: '',
-  COMPANY_EMAIL: 'hello@nextgensoftwares.com',
+  COMPANY_EMAIL: 'shekapurepramod1223@gmail.com',
   COMPANY_PHONE: '+1-555-234-5678'
 };

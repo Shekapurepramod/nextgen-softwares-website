@@ -198,7 +198,7 @@
         statusEl.textContent = 'Thank you! Your query has been received. Our team will respond within 24 hours.';
         statusEl.className = 'mt-3 text-sm font-medium text-emerald-600';
       } catch (err) {
-        statusEl.textContent = 'Unable to send right now. Please email us directly at ' + (cfg.COMPANY_EMAIL || 'hello@nextgensoftwares.com');
+        statusEl.textContent = 'Unable to send right now. Please email us directly at ' + (cfg.COMPANY_EMAIL || 'shekapurepramod1223@gmail.com');
         statusEl.className = 'mt-3 text-sm font-medium text-red-600';
       } finally {
         submitBtn.disabled = false;
