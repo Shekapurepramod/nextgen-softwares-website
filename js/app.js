@@ -137,10 +137,35 @@
     });
   }
 
-  // 6. Secure Query Form Submission
+  // 6. Secure Query Form Submission & Project/Collab Tabs
   const form = document.getElementById('query-form');
   const statusEl = document.getElementById('query-status');
   const submitBtn = document.getElementById('query-submit');
+  const tabProject = document.getElementById('tab-project');
+  const tabCollab = document.getElementById('tab-collab');
+  const serviceSelect = document.getElementById('query-service');
+  const messageInput = document.getElementById('query-message');
+
+  if (tabProject && tabCollab) {
+    const setTab = (isCollab) => {
+      tabProject.className = isCollab
+        ? 'px-5 py-2 rounded-full text-xs font-semibold text-slate-600 hover:text-brand-600 transition'
+        : 'px-5 py-2 rounded-full text-xs font-semibold bg-brand-600 text-white transition';
+      tabCollab.className = isCollab
+        ? 'px-5 py-2 rounded-full text-xs font-semibold bg-brand-600 text-white transition'
+        : 'px-5 py-2 rounded-full text-xs font-semibold text-slate-600 hover:text-brand-600 transition';
+      if (serviceSelect) {
+        serviceSelect.value = isCollab ? 'Collaboration / Partnership' : 'Website Development';
+      }
+      if (messageInput) {
+        messageInput.placeholder = isCollab
+          ? 'Tell us about your collaboration idea, partnership, or agency/creator synergy...'
+          : 'Tell us about your goals, timeline, and what you want to build...';
+      }
+    };
+    tabProject.addEventListener('click', () => setTab(false));
+    tabCollab.addEventListener('click', () => setTab(true));
+  }
 
   const sanitize = (str) => String(str || '').trim().slice(0, 3000);
 
