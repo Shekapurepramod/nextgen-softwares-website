@@ -37,12 +37,12 @@
   <!-- Fixed Header -->
   <header id="site-header" class="site-header">
     <div class="container-main flex items-center justify-between h-20">
-      <a href="#home" class="nav-brand">
+      <a href="#home" class="nav-brand whitespace-nowrap shrink-0">
         <img src="assets/logo.png" alt="NextGen Softwares" class="w-9 h-9 rounded-full object-cover border border-slate-200" />
         <span>NextGen <span class="accent">Softwares</span></span>
       </a>
 
-      <nav class="hidden lg:flex items-center gap-8">
+      <nav class="hidden lg:flex items-center gap-5 xl:gap-8">
         <a href="#home" class="nav-link active">Home</a>
         <a href="#about" class="nav-link">About</a>
         <a href="#services" class="nav-link">Services</a>
@@ -52,8 +52,9 @@
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
 
-      <div class="hidden lg:flex items-center gap-3">
-        <a href="#contact" class="btn-solid">Contact Now</a>
+      <div class="hidden lg:flex items-center gap-3 shrink-0">
+        <span id="ny2027-nav-badge" class="hidden items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold border border-amber-300 bg-amber-50 text-amber-800 whitespace-nowrap"></span>
+        <a href="#contact" class="btn-solid whitespace-nowrap">Contact Now</a>
       </div>
 
       <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100" aria-label="Open menu">
@@ -87,6 +88,25 @@
 
     <div class="container-main relative z-10 grid lg:grid-cols-[1.6fr_1fr] gap-12 items-center">
       <div>
+        <!-- New Year 2027 Wishing Card (Auto-activates at exact 12:00 AM on 1 Jan 2027) -->
+        <div id="ny2027-hero-wish" class="ny2027-hero-wish hidden mb-6" role="status" aria-live="polite">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5">
+              <span class="text-2xl" aria-hidden="true">🎆</span>
+              <div>
+                <div class="text-xs font-extrabold uppercase tracking-widest text-amber-300">Happy New Year 2027 • Jan 1, 2027</div>
+                <p class="text-sm sm:text-base font-semibold text-white">Wishing you breakthrough innovation, prosperity &amp; digital growth from NextGen Softwares!</p>
+              </div>
+            </div>
+            <button type="button" id="ny2027-replay-btn" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-amber-400 text-slate-950 hover:bg-amber-300 transition whitespace-nowrap">✨ Celebrate</button>
+          </div>
+        </div>
+
+        <div id="ny2027-countdown-pill" class="hidden mb-4 inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-slate-900 text-white text-xs font-semibold shadow-sm border border-amber-400/40">
+          <span class="text-amber-400" aria-hidden="true">✨</span>
+          <span>2027 Wishing Theme unlocks in <strong id="ny2027-countdown-timer" class="font-mono text-amber-300">--:--:--</strong></span>
+        </div>
+
         <div class="trust-badge mb-6">
           <span class="pulse-dot"></span>
           <span>Available for new Projects</span>
@@ -386,6 +406,230 @@
         </div>
       </article>
 
+      <!-- Company GitHub Project Catalog -->
+      <div class="mt-14 mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-t border-slate-100 pt-12">
+        <div>
+          <span class="section-eyebrow">GITHUB PROJECT CATALOG</span>
+          <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Shipped Products &amp; Client Websites</h3>
+          <p class="text-sm text-slate-600 mt-1">Verified NextGen Softwares builds published on GitHub with live production deployments.</p>
+        </div>
+        <a href="https://github.com/Shekapurepramod?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn-outline text-xs px-4 py-2 whitespace-nowrap">View All on GitHub →</a>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6 mb-14">
+        <!-- GitHub Project 1: Shri Multi-Services -->
+        <article class="service-card border-brand-100">
+          <a href="https://shri-multi-services.vercel.app" target="_blank" rel="noopener noreferrer" class="service-thumb block" aria-label="Open Shri Multi-Services live website">
+            <img src="assets/portfolio-shri-multi-services.svg" alt="Shri Multi-Services Bilingual 3D Digital Seva Website" loading="lazy" />
+          </a>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex flex-wrap items-center gap-2 mb-2.5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+                <span class="pulse-dot"></span> Live Project
+              </span>
+              <span class="text-xs font-bold text-brand-600 uppercase">3D Web App · Bilingual EN/ಕನ್ನಡ</span>
+            </div>
+            <h4 class="text-xl font-bold text-slate-900 mb-2">Shri Multi-Services — 3D Digital Seva Portal</h4>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1">
+              Production-ready, mobile-first bilingual (English &amp; Kannada) Digital Seva website for DEF Foundation in Mandaknalli, Bidar, featuring interactive Three.js 3D graphics, PWA support, and a Vercel serverless inquiry API with Gmail SMTP auto-replies.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="tech-badge text-xs">React 18</span>
+              <span class="tech-badge text-xs">TypeScript</span>
+              <span class="tech-badge text-xs">Three.js</span>
+              <span class="tech-badge text-xs">Framer Motion</span>
+              <span class="tech-badge text-xs">Vercel API</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 pt-4 border-t border-slate-100">
+              <a href="https://shri-multi-services.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-solid text-xs px-4 py-2">Open Live Demo →</a>
+              <a href="https://github.com/Shekapurepramod/shri-multi-services" target="_blank" rel="noopener noreferrer" class="btn-outline text-xs px-4 py-2">GitHub Repo</a>
+              <button type="button" class="text-xs font-semibold text-brand-600 hover:text-brand-700 px-2 py-2 ml-auto"
+                data-modal-title="Shri Multi-Services — Bilingual 3D Digital Seva Website"
+                data-modal-category="Live Client Website"
+                data-modal-body="Engineered with React 18, TypeScript, Vite, Tailwind CSS, React Three Fiber, and Framer Motion. Includes full English and Kannada localization, WebP-optimized asset pipeline, PWA manifest, SEO structured data, rate-limited Vercel serverless inquiry endpoint (/api/inquiry), honeypot bot defense, and automated dual-email confirmations via Nodemailer."
+                data-service-select="Website Development">Details</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- GitHub Project 2: Pramod 3D DevOps & Cloud Portfolio -->
+        <article class="service-card border-brand-100">
+          <a href="https://shekeapurepramod.vercel.app/" target="_blank" rel="noopener noreferrer" class="service-thumb block" aria-label="Open Pramod 3D Portfolio live website">
+            <img src="assets/portfolio-3d-portfolio.svg" alt="Pramod Shekapure 3D DevOps & Cloud Engineer Portfolio" loading="lazy" />
+          </a>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex flex-wrap items-center gap-2 mb-2.5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+                <span class="pulse-dot"></span> Live Project
+              </span>
+              <span class="text-xs font-bold text-brand-600 uppercase">3D Portfolio · DevOps &amp; Cloud</span>
+            </div>
+            <h4 class="text-xl font-bold text-slate-900 mb-2">3D DevOps &amp; Cloud Engineer Portfolio</h4>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1">
+              Responsive dark-theme engineering portfolio powered by React, Vite, and Tailwind CSS v4 with a lazy-loaded Three.js 3D hero scene, responsive WebP portrait pipeline, and dynamic client-side resume generation.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="tech-badge text-xs">React 18</span>
+              <span class="tech-badge text-xs">Vite 6</span>
+              <span class="tech-badge text-xs">Tailwind v4</span>
+              <span class="tech-badge text-xs">Three.js</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 pt-4 border-t border-slate-100">
+              <a href="https://shekeapurepramod.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-solid text-xs px-4 py-2">Open Live Demo →</a>
+              <a href="https://github.com/Shekapurepramod/pramod-3D-portflio" target="_blank" rel="noopener noreferrer" class="btn-outline text-xs px-4 py-2">GitHub Repo</a>
+              <button type="button" class="text-xs font-semibold text-brand-600 hover:text-brand-700 px-2 py-2 ml-auto"
+                data-modal-title="3D DevOps & Cloud Engineer Portfolio"
+                data-modal-category="3D Web & Portfolio"
+                data-modal-body="Built with React 18, Vite 6, Tailwind CSS v4, and a lazy-loaded Three.js hero scene for fast initial paint and smooth 60fps interaction. Deployed on both Vercel (shekeapurepramod.vercel.app) and GitHub Pages with automated GitHub Actions workflows."
+                data-service-select="Website Development">Details</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- GitHub Project 3: DBR Constructions Website -->
+        <article class="service-card border-brand-100">
+          <a href="https://shekapurepramod.github.io/demo_dbr_website/" target="_blank" rel="noopener noreferrer" class="service-thumb block" aria-label="Open DBR Constructions live website">
+            <img src="assets/portfolio-dbr-constructions.svg" alt="DBR Constructions Real Estate & Builder Website" loading="lazy" />
+          </a>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex flex-wrap items-center gap-2 mb-2.5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+                <span class="pulse-dot"></span> Live Project
+              </span>
+              <span class="text-xs font-bold text-brand-600 uppercase">Commercial Website · Real Estate</span>
+            </div>
+            <h4 class="text-xl font-bold text-slate-900 mb-2">DBR Constructions — Real Estate Platform</h4>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1">
+              Responsive, image-led real estate and builder showcase for DBR Constructions across Thane, Vashi, Vasai, Naigaon, and Badlapur, featuring interactive project pages, lead capture, and a security-patched Python admin backend.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="tech-badge text-xs">HTML5 / CSS3</span>
+              <span class="tech-badge text-xs">JavaScript</span>
+              <span class="tech-badge text-xs">Python</span>
+              <span class="tech-badge text-xs">Waitress</span>
+              <span class="tech-badge text-xs">bcrypt</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 pt-4 border-t border-slate-100">
+              <a href="https://shekapurepramod.github.io/demo_dbr_website/" target="_blank" rel="noopener noreferrer" class="btn-solid text-xs px-4 py-2">Open Live Demo →</a>
+              <a href="https://github.com/Shekapurepramod/demo_dbr_website" target="_blank" rel="noopener noreferrer" class="btn-outline text-xs px-4 py-2">GitHub Repo</a>
+              <button type="button" class="text-xs font-semibold text-brand-600 hover:text-brand-700 px-2 py-2 ml-auto"
+                data-modal-title="DBR Constructions — Real Estate & Builder Platform"
+                data-modal-category="Commercial Real Estate Website"
+                data-modal-body="Responsive multi-page property showcase featuring dedicated project detail views, structured inquiry capture, isolated SQLite storage, bcrypt-hashed admin authentication, Caddy reverse-proxy config, and pytest automated verification."
+                data-service-select="Website Development">Details</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- GitHub Project 4: School Management System & ERP -->
+        <article class="service-card border-brand-100">
+          <a href="https://github.com/Shekapurepramod/school-management-erp" target="_blank" rel="noopener noreferrer" class="service-thumb block" aria-label="Open School Management ERP GitHub repository">
+            <img src="assets/portfolio-school-erp.svg" alt="School Management System & ERP Platform" loading="lazy" />
+          </a>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex flex-wrap items-center gap-2 mb-2.5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-brand-700 bg-brand-50 border border-brand-200 px-2.5 py-0.5 rounded-full">
+                GitHub Project
+              </span>
+              <span class="text-xs font-bold text-brand-600 uppercase">Full-Stack ERP · Education</span>
+            </div>
+            <h4 class="text-xl font-bold text-slate-900 mb-2">School Management System &amp; ERP</h4>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1">
+              Enterprise-hardened Flask School ERP for managing students, teachers, subject workloads, OPEX expenses, and school assets with Chart.js executive analytics, CSRF protection, security headers, and rate limiting.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="tech-badge text-xs">Python</span>
+              <span class="tech-badge text-xs">Flask 3</span>
+              <span class="tech-badge text-xs">SQLAlchemy</span>
+              <span class="tech-badge text-xs">Bootstrap 5</span>
+              <span class="tech-badge text-xs">Chart.js</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 pt-4 border-t border-slate-100">
+              <a href="https://github.com/Shekapurepramod/school-management-erp" target="_blank" rel="noopener noreferrer" class="btn-solid text-xs px-4 py-2">View on GitHub →</a>
+              <button type="button" class="text-xs font-semibold text-brand-600 hover:text-brand-700 px-2 py-2 ml-auto"
+                data-modal-title="School Management System & ERP"
+                data-modal-category="Enterprise Education ERP"
+                data-modal-body="Full-stack Flask 3 and SQLAlchemy 2 ERP covering student CRUD, faculty subject assignments, OPEX expense tracking, asset registries, and animated Chart.js analytics. Security-hardened with Flask-WTF CSRF protection, WTForms validation, Flask-Talisman security headers, Flask-Limiter rate limiting, and audit logging."
+                data-service-select="Custom Software & Upgrades">Details</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- GitHub Project 5: NextGen Cloud Platform -->
+        <article class="service-card border-brand-100">
+          <a href="https://shekapurepramod.github.io/nextgen-cloud-platform/" target="_blank" rel="noopener noreferrer" class="service-thumb block" aria-label="Open NextGen Cloud Platform page">
+            <img src="assets/portfolio-nextgen-cloud.svg" alt="NextGen Cloud Platform DevOps & AI Ops Ecosystem" loading="lazy" />
+          </a>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex flex-wrap items-center gap-2 mb-2.5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+                <span class="pulse-dot"></span> Live Portal
+              </span>
+              <span class="text-xs font-bold text-brand-600 uppercase">Cloud · DevOps · AI Ops</span>
+            </div>
+            <h4 class="text-xl font-bold text-slate-900 mb-2">NextGen Cloud Platform — DevOps &amp; AI Ops</h4>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1">
+              Local-first DevOps, Cloud Engineering, Automation &amp; AI Operations ecosystem uniting a Python 3.12 backend API, React/Vite UI console, Docker workflows, Ansible playbooks, ArgoCD manifests, and AI agent modules.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="tech-badge text-xs">Python 3.12</span>
+              <span class="tech-badge text-xs">React + Vite</span>
+              <span class="tech-badge text-xs">Docker</span>
+              <span class="tech-badge text-xs">Ansible</span>
+              <span class="tech-badge text-xs">ArgoCD</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 pt-4 border-t border-slate-100">
+              <a href="https://shekapurepramod.github.io/nextgen-cloud-platform/" target="_blank" rel="noopener noreferrer" class="btn-solid text-xs px-4 py-2">Open Portal →</a>
+              <a href="https://github.com/Shekapurepramod/nextgen-cloud-platform" target="_blank" rel="noopener noreferrer" class="btn-outline text-xs px-4 py-2">GitHub Repo</a>
+              <button type="button" class="text-xs font-semibold text-brand-600 hover:text-brand-700 px-2 py-2 ml-auto"
+                data-modal-title="NextGen Cloud Platform — DevOps & AI Operations"
+                data-modal-category="Cloud & DevOps Ecosystem"
+                data-modal-body="Local-first cloud engineering and automation ecosystem featuring a Python 3.12 REST API with PBKDF2-HMAC-SHA256 authentication and HMAC-SHA256 session tokens, React + Vite dashboard, containerized Docker setup, CI/CD pipelines, Ansible automation, ArgoCD GitOps configs, and AI agent orchestration."
+                data-service-select="Custom Software & Upgrades">Details</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- GitHub Project 6: Wholesale Men's Wear Demo -->
+        <article class="service-card border-brand-100">
+          <a href="https://shekapurepramod.github.io/pramod-wholesaler-demo/" target="_blank" rel="noopener noreferrer" class="service-thumb block" aria-label="Open Wholesale Men's Wear Demo live website">
+            <img src="assets/portfolio-wholesaler-demo.svg" alt="Wholesale Men's Wear B2B Storefront Demo" loading="lazy" />
+          </a>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex flex-wrap items-center gap-2 mb-2.5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+                <span class="pulse-dot"></span> Live Project
+              </span>
+              <span class="text-xs font-bold text-brand-600 uppercase">B2B Commerce · Static Web</span>
+            </div>
+            <h4 class="text-xl font-bold text-slate-900 mb-2">Maxx Wholesaler — B2B Apparel Storefront</h4>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1">
+              Ultra-fast, mobile-first B2B wholesale men's wear storefront built for retail partners in Maharashtra, featuring a dark &amp; gold theme, 6 curated apparel categories, scroll reveal animations, and direct WhatsApp bulk enquiry routing.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="tech-badge text-xs">HTML5</span>
+              <span class="tech-badge text-xs">CSS3</span>
+              <span class="tech-badge text-xs">Vanilla JS</span>
+              <span class="tech-badge text-xs">WhatsApp API</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 pt-4 border-t border-slate-100">
+              <a href="https://shekapurepramod.github.io/pramod-wholesaler-demo/" target="_blank" rel="noopener noreferrer" class="btn-solid text-xs px-4 py-2">Open Live Demo →</a>
+              <a href="https://github.com/Shekapurepramod/pramod-wholesaler-demo" target="_blank" rel="noopener noreferrer" class="btn-outline text-xs px-4 py-2">GitHub Repo</a>
+              <button type="button" class="text-xs font-semibold text-brand-600 hover:text-brand-700 px-2 py-2 ml-auto"
+                data-modal-title="Maxx Wholesaler — B2B Apparel Storefront"
+                data-modal-category="E-Commerce & B2B Website"
+                data-modal-body="Zero-dependency static B2B wholesale website engineered for instant mobile loading on retail networks. Features a dark & gold luxury palette, 6 product categories, responsive mobile drawer, IntersectionObserver scroll animations, and an automated WhatsApp bulk order enquiry builder."
+                data-service-select="Website Development">Details</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="mb-6">
+        <span class="section-eyebrow">CAPABILITY HIGHLIGHTS</span>
+        <h3 class="text-xl font-bold text-slate-900">Core Engineering Case Studies</h3>
+      </div>
+
       <div class="grid md:grid-cols-3 gap-6">
         <article class="service-card">
           <div class="service-thumb"><img src="assets/portfolio-animation.svg" alt="60fps Motion System" /></div>
@@ -634,7 +878,7 @@
       </div>
 
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-        <p>© 2026 NextGen Softwares. All rights reserved.</p>
+        <p>© <span id="copyright-year">2026</span> NextGen Softwares. All rights reserved.</p>
         <div class="flex items-center gap-4">
           <a href="#about" class="hover:text-white transition">Privacy Policy</a>
           <span>|</span>
@@ -653,6 +897,15 @@
       <p id="modal-body" class="text-sm text-slate-600 leading-relaxed mb-6"></p>
       <button id="modal-cta" type="button" class="btn-solid w-full">Request This Service →</button>
     </div>
+  </div>
+
+  <!-- New Year 2027 Celebration Canvas & Controls -->
+  <canvas id="ny2027-canvas" aria-hidden="true"></canvas>
+
+  <div id="ny2027-controls" class="hidden fixed bottom-20 left-6 z-40 flex items-center gap-2 bg-slate-900/95 text-white border border-amber-400/50 rounded-full px-3.5 py-2 shadow-2xl backdrop-blur-md text-xs">
+    <span class="text-amber-400 font-bold">🎆 2027</span>
+    <button type="button" id="ny2027-fireworks-btn" class="px-2.5 py-1 rounded-full bg-amber-400 text-slate-950 font-bold hover:bg-amber-300 transition">Fireworks</button>
+    <button type="button" id="ny2027-toggle-btn" class="px-2.5 py-1 rounded-full bg-white/10 text-slate-200 hover:bg-white/20 transition">Classic Theme</button>
   </div>
 
   <!-- Back to Top -->

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bgCloud" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="cloudGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgCloud)"/>
+  <circle cx="660" cy="110" r="180" fill="#00D4FF" fill-opacity="0.1"/>
+  <circle cx="150" cy="400" r="160" fill="#6366F1" fill-opacity="0.1"/>
+  <rect x="36" y="32" width="728" height="436" rx="20" fill="#091122" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="64" y="72" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="16" font-weight="800">NEXTGEN CLOUD PLATFORM</text>
+  <rect x="572" y="54" width="166" height="28" rx="14" fill="url(#cloudGrad)"/>
+  <text x="590" y="72" fill="#020617" font-family="Poppins, Arial, sans-serif" font-size="11" font-weight="700">DevOps · AI Ops</text>
+  <line x1="36" y1="98" x2="764" y2="98" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <!-- Architecture Nodes -->
+  <rect x="64" y="126" width="206" height="140" rx="14" fill="#111C33" stroke="#00D4FF" stroke-opacity="0.35"/>
+  <text x="84" y="158" fill="#38BDF8" font-family="Poppins, Arial, sans-serif" font-size="11" font-weight="700">BACKEND API</text>
+  <text x="84" y="190" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="800">Python 3.12</text>
+  <text x="84" y="216" fill="#94A3B8" font-family="Poppins, Arial, sans-serif" font-size="11">PBKDF2 + HMAC Tokens</text>
+  <text x="84" y="242" fill="#22E58A" font-family="Poppins, Arial, sans-serif" font-size="11">SQLite Local-First</text>
+
+  <rect x="297" y="126" width="206" height="140" rx="14" fill="#111C33" stroke="#818CF8" stroke-opacity="0.35"/>
+  <text x="317" y="158" fill="#818CF8" font-family="Poppins, Arial, sans-serif" font-size="11" font-weight="700">UI CONSOLE</text>
+  <text x="317" y="190" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="800">React + Vite</text>
+  <text x="317" y="216" fill="#94A3B8" font-family="Poppins, Arial, sans-serif" font-size="11">Cloud &amp; Lab Workbenches</text>
+  <text x="317" y="242" fill="#38BDF8" font-family="Poppins, Arial, sans-serif" font-size="11">Real-Time Telemetry</text>
+
+  <rect x="530" y="126" width="206" height="140" rx="14" fill="#111C33" stroke="#22E58A" stroke-opacity="0.35"/>
+  <text x="550" y="158" fill="#22E58A" font-family="Poppins, Arial, sans-serif" font-size="11" font-weight="700">AUTOMATION</text>
+  <text x="550" y="190" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="800">AI Agents</text>
+  <text x="550" y="216" fill="#94A3B8" font-family="Poppins, Arial, sans-serif" font-size="11">Ansible · ArgoCD · CI/CD</text>
+  <text x="550" y="242" fill="#FBBF24" font-family="Poppins, Arial, sans-serif" font-size="11">Dockerized Workflows</text>
+
+  <!-- Pipeline Strip -->
+  <rect x="64" y="290" width="672" height="146" rx="16" fill="#111C33" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="88" y="324" fill="#F8FAFC" font-family="Poppins, Arial, sans-serif" font-size="13" font-weight="700">Cloud Engineering Stack</text>
+  <rect x="88" y="348" width="112" height="36" rx="10" fill="#0B1324" stroke="#38BDF8" stroke-opacity="0.3"/>
+  <text x="116" y="370" fill="#38BDF8" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="600">Docker</text>
+  <rect x="216" y="348" width="112" height="36" rx="10" fill="#0B1324" stroke="#818CF8" stroke-opacity="0.3"/>
+  <text x="242" y="370" fill="#818CF8" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="600">Ansible</text>
+  <rect x="344" y="348" width="112" height="36" rx="10" fill="#0B1324" stroke="#22E58A" stroke-opacity="0.3"/>
+  <text x="369" y="370" fill="#22E58A" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="600">ArgoCD</text>
+  <rect x="472" y="348" width="112" height="36" rx="10" fill="#0B1324" stroke="#FBBF24" stroke-opacity="0.3"/>
+  <text x="502" y="370" fill="#FBBF24" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="600">CI / CD</text>
+  <rect x="600" y="348" width="112" height="36" rx="10" fill="#0B1324" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <text x="625" y="370" fill="#E2E8F0" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="600">AI Ops</text>
+  <text x="88" y="414" fill="#94A3B8" font-family="Poppins, Arial, sans-serif" font-size="11">shekapurepramod.github.io/nextgen-cloud-platform</text>
+</svg>

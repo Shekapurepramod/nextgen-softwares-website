@@ -231,4 +231,170 @@
       }
     });
   }
+
+  // 7. New Year 2027 Wishing Theme (Activates at exact 12:00:00 AM on 1 Jan 2027)
+  const NY_START = new Date(2027, 0, 1, 0, 0, 0, 0).getTime();
+  const NY_END = new Date(2027, 0, 8, 0, 0, 0, 0).getTime(); // Active Jan 1 - Jan 7, 2027
+  const PREVIEW_PARAM = new URLSearchParams(window.location.search).get('ny2027');
+
+  const heroWishEl = document.getElementById('ny2027-hero-wish');
+  const countdownPill = document.getElementById('ny2027-countdown-pill');
+  const countdownTimer = document.getElementById('ny2027-countdown-timer');
+  const navBadge = document.getElementById('ny2027-nav-badge');
+  const controlsEl = document.getElementById('ny2027-controls');
+  const toggleThemeBtn = document.getElementById('ny2027-toggle-btn');
+  const fireworksBtn = document.getElementById('ny2027-fireworks-btn');
+  const replayBtn = document.getElementById('ny2027-replay-btn');
+  const copyrightYearEl = document.getElementById('copyright-year');
+  const nyCanvas = document.getElementById('ny2027-canvas');
+
+  let nyActive = false;
+  let nyUserPaused = sessionStorage.getItem('nextgen-ny2027-paused') === '1';
+  let nyBursted = false;
+  let particles = [];
+  let rafId = null;
+
+  const prefersReducedMotion = () =>
+    window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const launchFireworks = (burstCount = 5) => {
+    if (!nyCanvas || prefersReducedMotion()) return;
+    const ctx = nyCanvas.getContext('2d');
+    if (!ctx) return;
+
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = window.innerWidth;
+    const h = window.innerHeight;
+    nyCanvas.width = Math.floor(w * dpr);
+    nyCanvas.height = Math.floor(h * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const palette = ['#fbbf24', '#f59e0b', '#818cf8', '#34d399', '#38bdf8', '#f472b6'];
+    for (let b = 0; b < burstCount; b++) {
+      const cx = w * (0.15 + Math.random() * 0.7);
+      const cy = h * (0.14 + Math.random() * 0.36);
+      const count = 34;
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.2;
+        const speed = 1.8 + Math.random() * 4.4;
+        particles.push({
+          x: cx,
+          y: cy,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed - 0.8,
+          alpha: 1,
+          decay: 0.012 + Math.random() * 0.012,
+          radius: 1.8 + Math.random() * 2.2,
+          color: palette[Math.floor(Math.random() * palette.length)]
+        });
+      }
+    }
+
+    if (!rafId) {
+      const step = () => {
+        ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        particles = particles.filter((p) => p.alpha > 0.02);
+        for (const p of particles) {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.055; // gentle gravity
+          p.vx *= 0.988;
+          p.alpha -= p.decay;
+          ctx.globalAlpha = Math.max(0, p.alpha);
+          ctx.fillStyle = p.color;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+        if (particles.length > 0) {
+          rafId = requestAnimationFrame(step);
+        } else {
+          ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+          rafId = null;
+        }
+      };
+      rafId = requestAnimationFrame(step);
+    }
+  };
+
+  const applyNewYearTheme = (enabled, shouldBurst) => {
+    nyActive = enabled;
+    document.documentElement.classList.toggle('theme-newyear-2027', enabled);
+    if (heroWishEl) heroWishEl.classList.toggle('hidden', !enabled);
+    if (navBadge) {
+      navBadge.textContent = enabled ? '✨ 2027 Edition' : '';
+      navBadge.classList.toggle('hidden', !enabled);
+      navBadge.classList.toggle('xl:inline-flex', enabled);
+    }
+    if (toggleThemeBtn) {
+      toggleThemeBtn.textContent = enabled ? 'Classic Theme' : '✨ 2027 Theme';
+    }
+    if (shouldBurst && enabled) {
+      launchFireworks(6);
+    }
+  };
+
+  const formatCountdown = (ms) => {
+    const totalSec = Math.max(0, Math.floor(ms / 1000));
+    const days = Math.floor(totalSec / 86400);
+    const hrs = Math.floor((totalSec % 86400) / 3600);
+    const mins = Math.floor((totalSec % 3600) / 60);
+    const secs = totalSec % 60;
+    const pad = (n) => String(n).padStart(2, '0');
+    return days > 0
+      ? `${days}d ${pad(hrs)}:${pad(mins)}:${pad(secs)}`
+      : `${pad(hrs)}:${pad(mins)}:${pad(secs)}`;
+  };
+
+  const tickNewYearClock = () => {
+    const now = Date.now();
+    if (copyrightYearEl) {
+      const yr = now >= NY_START ? 2027 : new Date(now).getFullYear();
+      copyrightYearEl.textContent = String(yr);
+    }
+
+    const forcedOn = PREVIEW_PARAM === '1' || PREVIEW_PARAM === 'preview';
+    const forcedOff = PREVIEW_PARAM === '0';
+    const inWindow = !forcedOff && (forcedOn || (now >= NY_START && now < NY_END));
+
+    if (inWindow) {
+      if (countdownPill) countdownPill.classList.add('hidden');
+      if (controlsEl) controlsEl.classList.remove('hidden');
+
+      if (!nyUserPaused && !nyActive) {
+        const triggerCelebration = !nyBursted;
+        nyBursted = true;
+        applyNewYearTheme(true, triggerCelebration);
+      } else if (nyUserPaused && nyActive) {
+        applyNewYearTheme(false, false);
+      }
+      return true;
+    }
+
+    // Before 12:00 AM on 1 Jan 2027: show live countdown when within 48 hours
+    if (!forcedOff && now < NY_START && NY_START - now <= 48 * 3600 * 1000) {
+      if (countdownPill && countdownTimer) {
+        countdownPill.classList.remove('hidden');
+        countdownTimer.textContent = formatCountdown(NY_START - now);
+      }
+    } else if (countdownPill) {
+      countdownPill.classList.add('hidden');
+    }
+    return false;
+  };
+
+  if (toggleThemeBtn) {
+    toggleThemeBtn.addEventListener('click', () => {
+      nyUserPaused = nyActive;
+      sessionStorage.setItem('nextgen-ny2027-paused', nyUserPaused ? '1' : '0');
+      applyNewYearTheme(!nyActive, !nyActive);
+    });
+  }
+
+  if (fireworksBtn) fireworksBtn.addEventListener('click', () => launchFireworks(5));
+  if (replayBtn) replayBtn.addEventListener('click', () => launchFireworks(6));
+
+  tickNewYearClock();
+  setInterval(tickNewYearClock, 250);
 })();
