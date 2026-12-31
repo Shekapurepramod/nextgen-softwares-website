@@ -47,8 +47,18 @@
     a.addEventListener('click', () => setMenuOpen(false));
   });
 
-  // 3. Scroll Reveal
-  const revealEls = document.querySelectorAll('[data-reveal]');
+  // 3. Scroll Reveal (safe for tall sections and short viewports)
+  const revealEls = Array.from(document.querySelectorAll('[data-reveal]'));
+  const revealInView = () => {
+    const vh = window.innerHeight || document.documentElement.clientHeight || 800;
+    revealEls.forEach((el) => {
+      if (el.classList.contains('revealed')) return;
+      const rect = el.getBoundingClientRect();
+      if (rect.top <= vh + 40 && rect.bottom >= -40) {
+        el.classList.add('revealed');
+      }
+    });
+  };
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -59,9 +69,11 @@
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.01, rootMargin: '60px 0px 60px 0px' }
     );
     revealEls.forEach((el) => observer.observe(el));
+    window.addEventListener('scroll', revealInView, { passive: true });
+    revealInView();
   } else {
     revealEls.forEach((el) => el.classList.add('revealed'));
   }
